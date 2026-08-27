@@ -1,0 +1,240 @@
+RESPUESTAS  PRÁCTICA 1 CV DIGITAL
+
+
+ENCABEZADOS Y PÁRRAFOS
+
+1. ¿Qué diferencia existe entre <h1> y <h2>?
+   <h1> representa el encabezado de mayor jerarquía e importancia en la página
+   (normalmente el título principal). <h2> representa 
+   un nivel de importancia menor, usado para subtítulos o secciones dentro del
+   documento. Visualmente <h1> se muestra más grande, pero la diferencia real
+   es semántica (de jerarquía de contenido), no solo de tamaño.
+
+2. ¿Cuántos niveles de encabezados existen en HTML?
+   Existen 6 niveles: <h1>, <h2>, <h3>, <h4>, <h5> y <h6>, del más al menos
+   importante.
+
+3. ¿Es recomendable utilizar <h1> solamente para cambiar el tamaño del texto?
+   ¿Por qué?
+   No. Los encabezados no deben usarse por su apariencia visual, sino por su
+   significado estructural. Usar <h1> únicamente para agrandar texto rompe la
+   jerarquía del documento, afecta la accesibilidad (lectores de pantalla). Para 
+   cambiar tamaño sin alterar el significado se debe usar CSS.
+
+
+LISTAS EN HTML
+
+1. ¿Qué significa <ul>?
+   "Unordered List" (lista no ordenada). Se usa cuando el orden de los
+   elementos no importa.
+
+2. ¿Qué significa <ol>?
+   "Ordered List" (lista ordenada). Se usa cuando el orden o la secuencia de
+   los elementos sí es relevante.
+
+3. ¿Para qué sirve <li>?
+   "List Item". Representa cada elemento individual dentro de una lista,
+   ya sea <ul> u <ol>.
+
+4. ¿Cuál es la diferencia entre una lista ordenada y una lista no ordenada?
+   La lista ordenada (<ol>) numera automáticamente sus elementos porque el
+   orden importa (por ejemplo, un ranking o pasos de un proceso). La lista no
+   ordenada (<ul>) muestra viñetas y no implica ninguna prioridad ni secuencia
+   entre los elementos.
+
+5. ¿En qué situación utilizarías <ul>?
+   Para enumerar elementos sin jerarquía de orden, como habilidades,
+   ingredientes o características de un producto.
+
+6. ¿En qué situación utilizarías <ol>?
+   Para enumerar pasos de un proceso, un ranking de dominio de tecnologías,
+   o cualquier secuencia donde el orden tiene significado.
+
+7. ¿Es posible colocar una lista dentro de otra lista?
+   Sí, se llaman "listas anidadas". Se logra colocando una etiqueta <ul> o
+   <ol> completa dentro de un elemento <li> de la lista principal. Ejemplo:
+
+   <ul>
+     <li>Lenguajes de programación
+       <ul>
+         <li>C</li>
+         <li>Java</li>
+       </ul>
+     </li>
+   </ul>
+
+   Esto se implementó en el CV en la sección de habilidades ("Herramientas
+   por categoría").
+
+
+IMAGEN DE PERFIL
+
+1. ¿Para qué sirve src?
+   Indica la ruta (URL o ubicación en el proyecto) del archivo de imagen que
+   se debe cargar y mostrar.
+
+2. ¿Para qué sirve alt?
+   Proporciona un texto alternativo que describe la imagen. Se muestra si la
+   imagen no puede cargarse y es leído por lectores de pantalla para personas
+   con discapacidad visual.
+
+3. ¿Qué sucede si la imagen no puede cargarse?
+   El navegador muestra el texto definido en el atributo alt en lugar de la
+   imagen, evitando que el usuario se quede sin información.
+
+4. ¿Qué diferencia existe entre alt y title?
+   alt es un texto alternativo obligatorio por accesibilidad, que reemplaza
+   la imagen cuando no se puede mostrar. title es un texto opcional que
+   aparece como un pequeño recuadro (tooltip) al pasar el cursor sobre el
+   elemento, y no reemplaza la imagen si esta falla.
+
+5. ¿Por qué es importante utilizar alt?
+   Porque mejora la accesibilidad web (lectores de pantalla), los buscadores no 
+   "ven" imágenes, solo texto y garantiza que la información no se pierda si la
+   imagen no carga.
+
+
+ENLACES
+
+1. ¿Qué función tiene la etiqueta <a>?
+   Crea un hipervínculo (enlace) que permite navegar hacia otra página, otro
+   sitio web, un archivo o una sección dentro del mismo documento.
+
+2. ¿Para qué sirve el atributo href?
+   Especifica el destino del enlace: la URL, ruta de archivo o identificador
+   de sección (#id) hacia donde debe dirigirse el usuario al hacer clic.
+
+3. ¿Para qué sirve target="_blank"?
+   Hace que el enlace se abra en una nueva pestaña o ventana del navegador,
+   en lugar de reemplazar la página actual.
+
+4. ¿Cuál es la diferencia entre un enlace interno y un enlace externo?
+   Un enlace interno dirige a otra parte del mismo sitio o documento (por
+   ejemplo, a una sección con #id). Un enlace externo dirige a un sitio web
+   distinto, fuera del dominio o proyecto actual (por ejemplo, GitHub).
+
+5. ¿Cómo se puede crear un enlace hacia otra parte de la misma página?
+   Asignando un id a la sección destino (ej. <section id="acerca">) y
+   creando un enlace que apunte a ese id usando # (ej. <a href="#acerca">).
+
+
+MENÚ DE NAVEGACIÓN
+
+1. ¿Para qué sirve el atributo id?
+   Asigna un identificador único a un elemento HTML, permitiendo hacer
+   referencia a él desde enlaces internos, CSS o JavaScript.
+
+2. ¿Qué significa href="#acerca"?
+   Indica que el enlace apunta a un elemento dentro de la misma página cuyo
+   atributo id sea "acerca".
+
+3. ¿Qué ocurre cuando se selecciona ese enlace?
+   El navegador se desplaza automáticamente (hace scroll) hasta el elemento
+   que tiene ese id, sin recargar la página.
+
+4. ¿Puede haber dos elementos con el mismo id?
+   No. El valor de id debe ser único dentro de todo el documento HTML. Si se
+   repite, el navegador solo reconocerá correctamente el primero, y el
+   HTML dejaría de ser válido.
+
+
+10. TABLA DE IDIOMAS
+
+1. ¿Para qué sirve <table>?
+   Sirve para organizar y mostrar datos en formato de filas y columnas,
+   como tablas comparativas o listados de datos relacionados.
+
+2. ¿Qué representa <tr>?
+   "Table Row". Representa una fila dentro de la tabla.
+
+3. ¿Qué diferencia existe entre <th> y <td>?
+   <th> ("table header") define una celda de encabezado, que normalmente se
+   muestra en negrita y centrada, describiendo el contenido de la columna o
+   fila. <td> ("table data") define una celda de datos normal.
+
+4. ¿Qué representa una fila?
+   Un conjunto horizontal de celdas relacionadas entre sí, por ejemplo un
+   registro completo (un idioma y su nivel).
+
+5. ¿Qué representa una columna?
+   Un conjunto vertical de celdas que comparten el mismo tipo de dato en
+   todas las filas, por ejemplo, todos los niveles de idioma.
+
+6. ¿En qué situaciones es adecuado utilizar una tabla?
+   Cuando se necesita mostrar datos tabulares reales, es decir, información
+   que naturalmente se organiza en filas y columnas con relación entre sí
+   (horarios, calificaciones, comparativas, niveles de idioma, etc.).
+
+7. ¿Sería correcto utilizar una tabla únicamente para acomodar visualmente
+   una página? Explica.
+   No es correcto. Usar tablas solo para maquetar el diseño visual de una
+   página (en lugar de mostrar datos reales) es una mala práctica: mezcla
+   estructura con presentación, dificulta la accesibilidad para lectores de
+   pantalla y hace el código menos semántico y más difícil de mantener. Para
+   maquetación se deben usar CSS y etiquetas como <div>, <section>, etc.
+
+
+11. ETIQUETAS SEMÁNTICAS
+
+1. ¿Qué significa que una etiqueta sea semántica?
+   Que su nombre describe claramente el significado o el propósito del
+   contenido que contiene, y no solo su apariencia. Por ejemplo, <nav>
+   indica claramente "esto es un menú de navegación", a diferencia de un
+   <div> genérico que no aporta significado.
+
+2. ¿Para qué sirve <header>?
+   Para definir la cabecera de la página o de una sección, generalmente con
+   el título, logo o información introductoria.
+
+3. ¿Para qué sirve <nav>?
+   Para agrupar los enlaces de navegación principales del sitio o documento.
+
+4. ¿Para qué sirve <main>?
+   Para delimitar el contenido principal y único de la página, excluyendo
+   elementos repetitivos como menús, cabeceras o pies de página.
+
+5. ¿Para qué sirve <section>?
+   Para agrupar un bloque de contenido temáticamente relacionado, usualmente
+   acompañado de su propio encabezado.
+
+6. ¿Para qué sirve <footer>?
+   Para definir el pie de página, que suele contener información de
+   cierre como derechos de autor, contacto o fecha.
+
+7. ¿Qué ventaja tiene utilizar estas etiquetas en lugar de colocar todo el
+   contenido directamente dentro de <body>?
+   Mejoran la accesibilidad (los lectores de pantalla pueden identificar y
+   saltar entre secciones), benefician a que los buscadores entienden mejor
+   la estructura de la página, y hacen el código más legible, organizado y
+   fácil de mantener para otros desarrolladores.
+
+
+16. AUDIO O VIDEO
+
+1. ¿Para qué sirve controls?
+   Muestra los controles nativos del navegador (reproducir, pausar, volumen,
+   barra de progreso) para que el usuario pueda interactuar con el audio o
+   video.
+
+2. ¿Para qué sirve <source>?
+   Permite especificar uno o varios archivos de origen (con distintos
+   formatos) para el elemento <audio> o <video>, dando al navegador
+   opciones por si no es compatible con alguno de los formatos.
+
+3. ¿Qué indica el atributo type?
+   Indica el tipo MIME del archivo multimedia (por ejemplo, "audio/mpeg" o
+   "video/mp4"), lo que permite al navegador saber cómo interpretarlo antes
+   de descargarlo.
+
+4. ¿Qué diferencia existe entre <audio> y <video>?
+   <audio> reproduce únicamente contenido sonoro, sin salida visual. <video>
+   reproduce contenido audiovisual y muestra una imagen o cuadro en pantalla,
+   además de poder incluir sonido.
+
+5. ¿Qué otros atributos pueden utilizar estas etiquetas? Menciona al menos
+   tres.
+   - autoplay: reproduce el archivo automáticamente al cargar la página.
+   - loop: repite la reproducción indefinidamente al terminar.
+   - muted: inicia el audio/video silenciado.
+   - poster (solo en <video>): muestra una imagen antes de reproducir el video.
+   - preload: indica al navegador si debe precargar el archivo (none, metadata, auto).
